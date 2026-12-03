@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d92920">
+  <meta name="description" content="Royal Aqua Premium Water. Explore packaged drinking water for everyday hydration, hospitality, events and bulk supply.">
+  <title>Royal Aqua — Feel Royal. Drink Royal.</title>
+  <link rel="icon" type="image/webp" href="./royal-aqua-logo.webp">
+  <style>
+    :root{--red:#d92920;--red-dark:#b91f19;--ink:#111820;--muted:#65717d;--line:#e7ebef;--blue:#edf7fc;--paper:#fff;--soft:#f7f9fb;--radius:24px;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}img{display:block;max-width:100%}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+    .topline{background:var(--ink);color:#fff;font-size:.78rem;letter-spacing:.04em;text-align:center;padding:8px 14px}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(231,235,239,.9)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;min-width:0}.brand img{width:154px;height:auto;max-height:56px;object-fit:contain}
+    .navlinks{display:flex;align-items:center;gap:28px;font-size:.9rem;color:#34404b}
+    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--red)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--red);border-radius:999px;padding:13px 21px;background:var(--red);color:white;font-weight:650;font-size:.91rem;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+    .btn:hover{background:var(--red-dark);transform:translateY(-2px);box-shadow:0 10px 24px #d929202b}
+    .btn.outline{background:transparent;color:var(--ink);border-color:#cbd2d9}.btn.outline:hover{border-color:var(--red);color:var(--red);box-shadow:none}
+    .menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font-size:1.2rem}
+    .hero{overflow:hidden;background:linear-gradient(135deg,#f0f8fc 0%,#fff 58%,#fff7f6 100%);padding:78px 0 64px;position:relative}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid #dcebf2;border-radius:50%;right:-160px;top:-210px;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:56px;position:relative}
+    .eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 16px}
+    h1,h2,h3,p{margin-top:0}h1{font-size:clamp(3.2rem,7vw,6.1rem);line-height:.98;letter-spacing:-.075em;margin-bottom:24px;font-weight:780}
+    h1 span{color:var(--red)}.lead{font-size:1.1rem;color:var(--muted);max-width:510px;margin-bottom:28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .microproof{display:flex;gap:18px;flex-wrap:wrap;margin-top:31px;color:#56616d;font-size:.82rem}
+    .microproof span:before{content:"✓";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#e4f5eb;color:#14824b;font-weight:800;margin-right:7px}
+    .hero-visual{min-height:480px;display:grid;place-items:center;position:relative}
+    .hero-orb{position:absolute;width:min(430px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,#e4f4fb 55%,#d2eaf5 100%);box-shadow:inset 0 0 0 1px #d6eaf3}
+    .hero-bottle{position:relative;z-index:1;width:min(330px,75%);max-height:490px;object-fit:contain;filter:drop-shadow(0 24px 25px #152b3b22);animation:float 5s ease-in-out infinite}
+    .stamp{position:absolute;right:0;bottom:46px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:0 12px 36px #142b3c12;font-size:.8rem;color:var(--mut);z-index:2}
+    .stamp strong{display:block;color:var(--ink);font-size:1rem}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+    section{padding:88px 0}.section-head{max-width:690px;margin-bottom:36px}.section-head.center{text-align:center;margin-inline:auto}.section-head h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.08;letter-spacing:-.055em;margin-bottom:15px}.section-head p{color:var(--muted);font-size:1.02rem;margin-bottom:0}
+    .section-head h2 em{font-style:normal;color:var(--red)}
+    .range-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .product-section{background:linear-gradient(180deg,#f5faff 0%,#fff 100%)}
+    .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .product-card{border:1px solid var(--line);border-radius:26px;background:#fff;overflow:hidden;box-shadow:0 12px 34px #142b3c08;transition:transform .25s,box-shadow .25s}
+    .product-card:hover{transform:translateY(-6px);box-shadow:0 22px 48px #142b3c14}
+    .product-photo{position:relative;height:340px;padding:22px 18px 22px;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(circle at 50% 42%,#fff 0,#eef8fc 72%,#e6f3f9 100%)}
+    .product-photo::after{content:"";position:absolute;left:50%;bottom:14px;width:46%;height:14px;transform:translateX(-50%);background:radial-gradient(ellipse at center,#142b3c22 0,#142b3c00 70%);pointer-events:none}
+    .product-photo img{position:relative;z-index:1;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 12px #142b3c18)}
+    /* all bottles stand on the same baseline; heights are proportional to pack size */
+    .product-card:nth-child(1) .product-photo img{height:64%}
+    .product-card:nth-child(2) .product-photo img{height:82%}
+    .product-card:nth-child(3) .product-photo img{height:100%}
+    .product-info{padding:24px 25px 26px}.product-kicker{font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--red);margin-bottom:7px}
+    .product-info h3{font-size:1.55rem;letter-spacing:-.04em;margin-bottom:7px}
+    .product-info p{font-size:.9rem;color:var(--muted);margin-bottom:18px;min-height:44px}
+    .product-info .btn{width:100%}
+    .range-card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;min-height:245px;background:#fff;transition:transform .25s,border-color .25s,box-shadow .25s;position:relative;overflow:hidden}
+    .range-card:hover{transform:translateY(-5px);border-color:#f0b7b3;box-shadow:0 18px 44px #101b2610}
+    .range-icon{width:48px;height:48px;border-radius:16px;background:#fff0ef;color:var(--red);display:grid;place-items:center;font-size:1.35rem;margin-bottom:30px}
+    .range-card h3{font-size:1.22rem;margin-bottom:8px;letter-spacing:-.02em}.range-card p{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+    .arrow{color:var(--red);font-size:.9rem;font-weight:700}
+    .feature-band{background:var(--ink);color:#fff;border-radius:32px;padding:clamp(30px,5vw,62px);display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center}
+    .feature-band .eyebrow{color:#ff8c84}.feature-band h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.07;letter-spacing:-.05em;margin-bottom:16px}.feature-band p{color:#bac4ce;max-width:440px}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .feature{border:1px solid #ffffff21;border-radius:18px;padding:20px;background:#ffffff08}.feature .num{font-size:.76rem;color:#ff8c84;font-weight:800;letter-spacing:.12em}.feature h3{font-size:1rem;margin:12px 0 5px}.feature p{font-size:.84rem;margin:0;color:#bac4ce}
+    .quality-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+    .quality{padding:25px;border:1px solid var(--line);border-radius:20px}.quality .symbol{font-size:1.45rem;color:var(--red);margin-bottom:18px}.quality h3{font-size:1.04rem;margin-bottom:7px}.quality p{font-size:.9rem;color:var(--muted);margin:0}
+    .compliance{background:var(--soft)}.compliance-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:start}
+    .compliance-note{font-size:.92rem;color:var(--muted)}.compliance-note strong{color:var(--ink)}
+    .credential-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .credential{border:1px solid #e2e7ec;background:#fff;border-radius:17px;padding:20px;min-height:120px}
+    .credential b{display:block;font-size:1.06rem;letter-spacing:.02em;margin-bottom:6px}.credential small{display:block;color:var(--muted);line-height:1.45}.credential .status{display:inline-block;margin-top:10px;border-radius:999px;padding:4px 8px;font-size:.68rem;font-weight:750;background:#fff4df;color:#875800}
+    .credential .status.verified{background:#e5f7ec;color:#167347}
+    .industries{background:#f5faff}.industry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .industry{background:#fff;border:1px solid #e5edf2;border-radius:16px;padding:19px;font-weight:650;font-size:.91rem;display:flex;gap:10px;align-items:center}.industry span{color:var(--red)}
+    .cta-panel{display:flex;justify-content:space-between;align-items:center;gap:24px;background:#fff4f2;border:1px solid #ffe0dd;border-radius:28px;padding:clamp(28px,4vw,48px)}
+    .cta-panel h2{font-size:clamp(1.8rem,3.5vw,2.7rem);letter-spacing:-.05em;line-height:1.1;margin-bottom:10px}.cta-panel p{color:var(--muted);margin-bottom:0}
+    .faq-wrap{max-width:800px;margin:auto}.faq-wrap .section-head{text-align:center;margin-inline:auto}
+    details{border-bottom:1px solid var(--line);padding:19px 0}summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:1.3rem;color:var(--red);font-weight:500}details[open] summary:after{content:"−"}details p{color:var(--muted);margin:12px 32px 0 0;font-size:.94rem}
+    .contact{background:var(--soft)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}
+    .contact h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.055em;line-height:1.08}.contact-copy p{color:var(--muted)}
+    .contact-method{padding:15px 0;border-bottom:1px solid var(--line)}.contact-method b{display:block}.contact-method span{color:var(--muted);font-size:.9rem}
+    form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:14px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-size:.78rem;font-weight:750;color:#3c4651;display:block;margin-bottom:6px}
+    input,select,textarea{width:100%;border:1px solid #dce2e7;border-radius:12px;padding:12px 13px;background:#fff;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:#e17a73;box-shadow:0 0 0 3px #d9292010}textarea{resize:vertical;min-height:100px}
+    .form-help{font-size:.78rem;color:var(--muted);margin:0}
+    footer{background:#101820;color:#c6ced6;padding:44px 0 24px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:32px}.footer-brand img{width:150px;background:#fff;border-radius:8px;padding:5px;margin-bottom:12px}.footer-brand p{font-size:.86rem;color:#9ba7b2;max-width:260px}.footer-links{display:flex;gap:24px;flex-wrap:wrap;font-size:.88rem}.footer-links a:hover{color:#fff}.footer-bottom{border-top:1px solid #ffffff1b;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8f9ba7;font-size:.77rem}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:45;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20bd68;color:#fff;font-size:1.4rem;box-shadow:0 9px 28px #122b1d35;transition:transform .2s}.whatsapp:hover{transform:translateY(-3px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:900px){.navlinks{gap:16px}.hero-grid{gap:25px}.hero-visual{min-height:390px}.feature-band,.contact-grid{grid-template-columns:1fr}.industry-grid{grid-template-columns:repeat(2,1fr)}.feature-band{gap:24px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.wrap{width:min(var(--max),calc(100% - 32px))}.topline{font-size:.7rem}.nav{height:68px}.brand img{width:128px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 24px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0}.nav .nav-cta{padding:10px 14px;font-size:.82rem}.hero{padding:50px 0 30px}.hero-grid{grid-template-columns:1fr;gap:10px}.hero h1{font-size:clamp(3.25rem,14vw,5rem)}.lead{font-size:1rem}.hero-visual{min-height:330px}.hero-circle{width:min(300px,90vw)}.hero-bottle{width:74%;height:86%;max-height:340px}.stamp{right:0;bottom:15px;padding:11px 14px}section{padding:62px 0}.range-grid,.quality-grid,.product-grid{grid-template-columns:1fr}.product-photo{height:320px}.range-card{min-height:auto}.range-icon{margin-bottom:20px}.feature-list{grid-template-columns:1fr 1fr}.credential-grid{grid-template-columns:1fr 1fr}.industry-grid{grid-template-columns:1fr 1fr}.cta-panel{align-items:flex-start;flex-direction:column}.form-row{grid-template-columns:1fr}form{padding:20px}.footer-top{flex-direction:column}.footer-links{gap:16px}}
+    @media(max-width:390px){.nav .nav-cta{display:none}.microproof{gap:10px}.credential-grid,.feature-list,.industry-grid{grid-template-columns:1fr}.hero-visual{min-height:300px}}
+  </style>
+</head>
+<body>
+  <div class="topline">A refreshing choice for everyday moments · Retail, hospitality & bulk enquiries</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Royal Aqua home"><img src="./royal-aqua-logo.webp" alt="Royal Aqua Premium Water logo"></a>
+      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+        <a href="#products">Products</a><a href="#range">Our range</a><a href="#quality">Our standard</a><a href="#business">Business supply</a><a href="#faq">FAQs</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px">
+        <a class="btn nav-cta" href="#contact">Enquire now <span aria-hidden="true">↗</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Royal Aqua · Premium Water</p>
+          <h1>Feel Royal.<br><span>Drink Royal.</span></h1>
+          <p class="lead">A clean, refreshing water brand for everyday hydration, thoughtful hospitality and moments worth sharing.</p>
+          <div class="actions"><a class="btn" href="#contact">Make an enquiry <span aria-hidden="true">↗</span></a><a class="btn outline" href="#range">Explore Royal Aqua</a></div>
+          <div class="microproof"><span>Retail & bulk enquiries</span><span>Hospitality supply</span><span>Distribution enquiries</span></div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Royal Aqua water bottle">
+          <div class="hero-circle">
+            <img class="hero-bottle" src="./royal-aqua-bottle.webp.PNG" alt="Royal Aqua packaged drinking water bottle" fetchpriority="high">
+          </div>
+          <div class="stamp"><strong>Royal Aqua</strong>Everyday refreshment</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section" id="products">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">The Royal Aqua collection</p>
+          <h2>Find your perfect <em>size.</em></h2>
+          <p>Choose the bottle size that fits your moment — from a quick refreshment to everyday hydration.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-photo"><img src="./200ml.webp" alt="Royal Aqua 200ml water bottle" loading="lazy"></div>
+            <div class="product-info">
+              <div class="product-kicker">On-the-go refreshment</div>
+              <h3>200ml Bottle</h3>
+              <p>A compact size for short outings, meetings and individual servings.</p>
+              <a class="btn" href="#contact" data-sku="200ml">Enquire about 200ml <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-photo"><img src="./500ml.webp" alt="Royal Aqua 500ml water bottle" loading="lazy"></div>
+            <div class="product-info">
+              <div class="product-kicker">Everyday favourite</div>
+              <h3>500ml Bottle</h3>
+              <p>A handy everyday option for travel, retail and hospitality.</p>
+              <a class="btn" href="#contact" data-sku="500ml">Enquire about 500ml <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-photo"><img src="./1000ml.webp" alt="Royal Aqua 1000ml water bottle" loading="lazy"></div>
+            <div class="product-info">
+              <div class="product-kicker">More to enjoy</div>
+              <h3>1000ml Bottle</h3>
+              <p>A larger bottle for longer days, shared tables and everyday use.</p>
+              <a class="btn" href="#contact" data-sku="1000ml">Enquire about 1000ml <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="range">
+      <div class="wrap">
+        <div class="section-head reveal"><p class="eyebrow">Made for your moment</p><h2>One brand. <em>Many occasions.</em></h2><p>From a quick refreshment to a large gathering, tell us what you need and we’ll help you find the right supply option.</p></div>
+        <div class="range-grid">
+          <article class="range-card reveal"><div class="range-icon" aria-hidden="true">↗</div><h3>Everyday retail</h3><p>For neighbourhood stores, convenience shops and customers on the move.</p><a class="arrow" href="#contact" data-interest="Retail order">Enquire about retail supply ↗</a></article>
+          <article class="range-card reveal"><div class="range-icon" aria-hidden="true">✦</div><h3>Events & hospitality</h3><p>For hotels, restaurants, cafés, meetings, celebrations and guest experiences.</p><a class="arrow" href="#contact" data-interest="Events / hospitality">Plan your supply ↗</a></article>
+          <article class="range-card reveal"><div class="range-icon" aria-hidden="true">⇄</div><h3>Bulk & distribution</h3><p>For businesses and prospective distribution partners looking to discuss volume requirements.</p><a class="arrow" href="#contact" data-interest="Wholesale / distribution">Discuss a partnership ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality" style="padding-top:0">
+      <div class="wrap">
+        <div class="feature-band reveal">
+          <div><p class="eyebrow">Our standard</p><h2>Good water deserves a clear standard.</h2><p>We believe trust comes from transparent product information, responsible handling and clear communication. Add your verified manufacturing and quality details here before publishing.</p><a class="btn" href="#products">Explore bottle sizes <span aria-hidden="true">↗</span></a></div>
+          <div class="feature-list">
+            <article class="feature"><span class="num">01 / QUALITY</span><h3>Verified process</h3><p>Publish only the purification and testing details confirmed by your manufacturer.</p></article>
+            <article class="feature"><span class="num">02 / SAFETY</span><h3>Clear information</h3><p>Keep batch, label and licence details accurate and easy to find.</p></article>
+            <article class="feature"><span class="num">03 / PACKAGING</span><h3>Sealed for delivery</h3><p>Describe packaging and handling practices that are actually in place.</p></article>
+            <article class="feature"><span class="num">04 / SERVICE</span><h3>Reliable supply</h3><p>Share current order quantities, delivery areas and lead times with customers.</p></article>
+          </div>
+        </div>
+        <div class="quality-grid">
+          <article class="quality reveal"><div class="symbol" aria-hidden="true">◉</div><h3>Product transparency</h3><p>Use the exact product name, pack size, MRP and label details for each SKU.</p></article>
+          <article class="quality reveal"><div class="symbol" aria-hidden="true">◇</div><h3>Traceable information</h3><p>Display the valid manufacturer/packer information and licence details as applicable.</p></article>
+          <article class="quality reveal"><div class="symbol" aria-hidden="true">↗</div><h3>Responsive service</h3><p>Give customers a direct route to ask about availability, orders and partnerships.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="industries" id="business">
+      <div class="wrap">
+        <div class="section-head center reveal"><p class="eyebrow">Business supply</p><h2>For businesses that keep people <em>refreshed.</em></h2><p>Tell us your location, expected volume and timeline so we can discuss the right arrangement.</p></div>
+        <div class="industry-grid">
+          <div class="industry reveal"><span>✦</span> Hotels & resorts</div><div class="industry reveal"><span>✦</span> Restaurants & cafés</div>
+          <div class="industry reveal"><span>✦</span> Events & caterers</div><div class="industry reveal"><span>✦</span> Offices & workplaces</div>
+          <div class="industry reveal"><span>✦</span> Retail stores</div><div class="industry reveal"><span>✦</span> Distributors</div>
+          <div class="industry reveal"><span>✦</span> Institutions</div><div class="industry reveal"><span>✦</span> Corporate orders</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta-panel reveal"><div><p class="eyebrow">Let’s talk supply</p><h2>Have a requirement?<br>Let’s make it simple.</h2><p>Retail order, bulk enquiry or distribution opportunity — send us the details.</p></div><a class="btn" href="#contact">Start an enquiry <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq-wrap">
+        <div class="section-head reveal"><p class="eyebrow">FAQs</p><h2>Good to know.</h2><p>Quick answers to common product and business enquiries.</p></div>
+        <details class="reveal"><summary>How do I enquire about product availability?</summary><p>Use the enquiry form below and include your location, required pack size and approximate quantity.</p></details>
+        <details class="reveal"><summary>Do you accept bulk or corporate orders?</summary><p>Send your expected quantity, delivery location and preferred date. The team can confirm availability and terms.</p></details>
+        <details class="reveal"><summary>Can I become a distributor?</summary><p>Choose “Wholesale / distribution” in the enquiry form and share your operating area and business details.</p></details>
+        <details class="reveal"><summary>What bottle sizes are available?</summary><p>Royal Aqua is shown here in 200ml, 500ml and 1000ml bottle sizes. Use the enquiry form to ask about availability and supply.</p></details>
+        <details class="reveal"><summary>Can you provide custom-labelled bottles?</summary><p>Send the event or business requirement in your enquiry. Availability, minimum order quantity and approval requirements must be confirmed before any commitment.</p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contact Royal Aqua</p><h2>Tell us what you need.</h2><p>Share a few details and continue the conversation on WhatsApp. We’ll have the information needed to respond to your enquiry.</p>
+          <div class="contact-method"><b>Retail & product enquiries</b><span>Pack availability, pricing and delivery areas</span></div>
+          <div class="contact-method"><b>Business enquiries</b><span>Bulk supply, hospitality and distribution</span></div>
+          <p style="font-size:.8rem;margin-top:18px">Please confirm the phone number and social links in the setup guide before publishing.</p>
+        </div>
+        <form id="enquiryForm" class="reveal">
+          <div class="form-row"><div><label for="name">Your name *</label><input id="name" name="name" placeholder="Full name" required autocomplete="name"></div><div><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="+91" required autocomplete="tel"></div></div>
+          <div class="form-row"><div><label for="type">Enquiry type</label><select id="type" name="type"><option>Retail order</option><option>Wholesale / distribution</option><option>Events / hospitality</option><option>Corporate order</option><option>Other</option></select></div><div><label for="pack">Pack / product interest</label><input id="pack" name="pack" placeholder="Pack size or product"></div></div>
+          <div><label for="location">City / delivery location</label><input id="location" name="location" placeholder="City, state"></div>
+          <div><label for="message">Requirement *</label><textarea id="message" name="message" placeholder="Approx. quantity, date or any other details" required></textarea></div>
+          <button class="btn" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-help">This opens WhatsApp with your message prepared. You can review it before sending.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand"><img src="./royal-aqua-logo.webp" alt="Royal Aqua logo"><p>Feel Royal. Drink Royal.<br>Premium water for everyday moments.</p></div>
+        <div class="footer-links"><a href="#products">Products</a><a href="#range">Our range</a><a href="#quality">Our standard</a><a href="#business">Business supply</a><a href="#contact">Contact</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Royal Aqua. All rights reserved.</span><span>Feel Royal. Drink Royal.</span></div>
+    </div>
+  </footer>
+  <a class="whatsapp" id="waFloat" href="https://wa.me/918460830085?text=Hi%20Royal%20Aqua%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener" aria-label="Message Royal Aqua on WhatsApp">✆</a>
+
+  <script>
+    // Before launch, update WA_NUMBER in this script and the floating WhatsApp link below.
+    const WA_NUMBER = "918460830085"; // Replace with the brand's confirmed WhatsApp number.
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navlinks = document.getElementById("navlinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navlinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.textContent = open ? "×" : "☰";
+    });
+    navlinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      navlinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    }));
+
+
+    document.querySelectorAll("[data-sku]").forEach(link => link.addEventListener("click", () => {
+      document.getElementById("pack").value = link.dataset.sku + " Royal Aqua bottle";
+      document.getElementById("type").value = "Retail order";
+    }));
+
+    document.querySelectorAll("[data-interest]").forEach(link => link.addEventListener("click", () => {
+      const select = document.getElementById("type");
+      const interest = link.dataset.interest;
+      if (interest.includes("Retail")) select.value = "Retail order";
+      else if (interest.includes("Events")) select.value = "Events / hospitality";
+      else select.value = "Wholesale / distribution";
+    }));
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    document.getElementById("enquiryForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const get = id => document.getElementById(id).value.trim();
+      const message = [
+        "Hi Royal Aqua, I have an enquiry.",
+        "Name: " + get("name"),
+        "Phone: " + get("phone"),
+        "Enquiry type: " + get("type"),
+        "Pack / product: " + (get("pack") || "Not specified"),
+        "Location: " + (get("location") || "Not specified"),
+        "Requirement: " + get("message")
+      ].join("\n");
+      window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
